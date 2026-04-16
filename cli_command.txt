@@ -1,0 +1,13 @@
+pwd
+cd
+ls
+grep
+find
+touch
+cat
+nano
+rm
+mkdir
+rmdir
+chmod
+chown
